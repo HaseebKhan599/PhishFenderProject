@@ -1,0 +1,11 @@
+{
+  "name": "phishfender",
+  "version": "1.0.0",
+  "description": "FYP P-2074 Chrome extension for phishing detection.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}

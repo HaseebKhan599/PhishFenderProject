@@ -1,0 +1,23 @@
+// {
+//     "manifest_version": 3,
+//     "name": "PhishFender",
+//     "version": "1.0",
+//     "description": "FYP P-2074 Chrome extension for phishing detection.",
+//     "permissions": ["tabs", "activeTab", "storage"],
+//     "background": {
+//       "service_worker": "background.js"
+//     },
+//     "action": {
+//       "default_popup": "popup.html"
+//     },
+//     "content_scripts": [
+//       {
+//         "matches": ["<all_urls>"],
+//         "js": ["content.js"]
+//       }
+//     ],
+//     "options_ui": {
+//       "page": "options.html"
+//     }
+//   }
+  
